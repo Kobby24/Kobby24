@@ -1,71 +1,123 @@
-# 👋 Hi, I’m **Kobby24**  
-🎯 *Backend Developer | Python Enthusiast | USSD & Telco Solutions Builder*
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Kobby24, backend developer. Python, FastAPI and Django, machine learning, USSD and telco services.">
+</p>
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue.svg?logo=python)](https://www.python.org/)  
-[![Django](https://img.shields.io/badge/Django-%23232F3E.svg?logo=django&logoColor=white)](https://www.djangoproject.com/)  
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/)  
-[![Flask](https://img.shields.io/badge/Flask-%23000.svg?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)  
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)  
-[![Twilio](https://img.shields.io/badge/Twilio-Red?logo=twilio&logoColor=white)](https://www.twilio.com/)  
-[![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)](https://reactjs.org/)  
-[![Node.js](https://img.shields.io/badge/Node.js-339933.svg?logo=nodedotjs&logoColor=white)](https://nodejs.org/)  
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)  
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+I build backends in Python and put machine learning models behind interfaces people can actually use. Lately that means football transfer values, document chat, and cancer gene-expression research.
 
+<p>
+  <a href="https://rag-platform-frontend-wine.vercel.app"><b>Live demo</b></a> ·
+  <a href="mailto:kobbygilbert233@gmail.com"><b>Email</b></a> ·
+  <a href="https://x.com/KobbyGilbert1"><b>X</b></a> ·
+  <a href="https://github.com/Kobby24?tab=repositories"><b>All projects</b></a>
+</p>
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 👀 Interests
-- 🖥️ **Backend Development**: Building scalable, maintainable systems.
-- 🐍 **Python & SQL**: Writing high-performance backend logic and data access layers.
-- 🤖 **Machine Learning & AI**: Experimenting with Python-based AI projects.
-- 📲 **USSD & Telco Integration**: Crafting mobile solutions using Twilio, Django, and Node.js.
-- ⚡ **JavaScript & TypeScript**: Developing full-stack applications and React interfaces.
+## 🚀 Featured projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚽ <a href="https://github.com/Kobby24/Football-transfer-value-predictor">Pitchworth</a></h3>
+      <p>Type a footballer's name to see a predicted market value and why the model chose it. Then change the stats and watch it move.</p>
+      <p><code>FastAPI</code> <code>scikit-learn</code> <code>React</code> <code>SQLite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/Kobby24/rag-platform-backend">RAG as a Service</a></h3>
+      <p>A developer platform for chatting with your own files: accounts, projects, uploads and answers. <a href="https://rag-platform-frontend-wine.vercel.app">Try it</a> or see the <a href="https://github.com/Kobby24/rag-platform-frontend">frontend</a>.</p>
+      <p><code>FastAPI</code> <code>Supabase</code> <code>Gemini</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 <a href="https://github.com/Kobby24/microai_api">MicroAI</a></h3>
+      <p>A research API that runs cancer models on gene-expression data and explains each prediction with SHAP. Built with a collaborator.</p>
+      <p><code>FastAPI</code> <code>scikit-learn</code> <code>SHAP</code> <code>R</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚖️ <a href="https://github.com/Kobby24/ghana-toxicity-bias">Ghana Toxicity Bias</a></h3>
+      <p>Does a toxicity classifier score harmless sentences more harshly when they mention a Ghanaian ethnic group? A benchmark to find out, in progress.</p>
+      <p><code>Python</code> <code>PyTorch</code> <code>NLP</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🩻 <a href="https://github.com/DCIT-407-IMAGE-PROCESSING/ChestXrayEnhancement-Group01">Chest X-ray Enhancement</a></h3>
+      <p>Compares image enhancement methods on real chest X-rays, side by side. A group project I contributed to.</p>
+      <p><code>Python</code> <code>OpenCV</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔧 <a href="https://github.com/Kobby24/auto_parts_shop">Auto Parts Shop</a></h3>
+      <p>A storefront for browsing car parts by brand and model, with a shopping cart.</p>
+      <p><code>React</code> <code>Material UI</code></p>
+    </td>
+  </tr>
+</table>
 
-## 🌱 Currently Learning & Building
-- 🚀 Advanced **Flask + SQLAlchemy** architecture  
-- ⚙️ **Django + PostgreSQL** full-stack projects  
-- ⚡ Fast, async APIs with **FastAPI**  
-- 🔐 Secure APIs with **Token Authentication**  
-- 📞 Twilio-powered **USSD services** in Django & Node.js  
-- 🌐 Full-stack apps with **React, JavaScript & TypeScript**  
-- 🖼️ Automated **image card generation** with Python  
-- 📄 Branded **PDF reports** using FPDF  
-- 📈 Smart **student grading** & preview logic  
+## 🛠️ Tech stack
 
----
+<table>
+  <tr>
+    <th align="left">Backend</th>
+    <td>
+      <img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python">
+      <img src="assets/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+      <img src="assets/icons/django.svg" width="48" height="48" alt="Django" title="Django">
+      <img src="assets/icons/flask.svg" width="48" height="48" alt="Flask" title="Flask">
+      <img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Data</th>
+    <td>
+      <img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
+      <img src="assets/icons/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB">
+      <img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase" title="Supabase">
+      <img src="assets/icons/sqlite.svg" width="48" height="48" alt="SQLite" title="SQLite">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Machine learning</th>
+    <td>
+      <img src="assets/icons/scikitlearn.svg" width="48" height="48" alt="scikit-learn" title="scikit-learn">
+      <img src="assets/icons/pandas.svg" width="48" height="48" alt="pandas" title="pandas">
+      <img src="assets/icons/numpy.svg" width="48" height="48" alt="NumPy" title="NumPy">
+      <img src="assets/icons/opencv.svg" width="48" height="48" alt="OpenCV" title="OpenCV">
+      <img src="assets/icons/jupyter.svg" width="48" height="48" alt="Jupyter" title="Jupyter">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Frontend</th>
+    <td>
+      <img src="assets/icons/react.svg" width="48" height="48" alt="React" title="React">
+      <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+      <img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+      <img src="assets/icons/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS">
+      <img src="assets/icons/vitejs.svg" width="48" height="48" alt="Vite" title="Vite">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Tools</th>
+    <td>
+      <img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+      <img src="assets/icons/git.svg" width="48" height="48" alt="Git" title="Git">
+      <img src="assets/icons/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
+    </td>
+  </tr>
+</table>
 
-## 💼 Projects & Achievements
-- 🛠️ **Car Auto Parts Marketplace**: Multi-step Django web app for listing and purchasing auto parts.  
-- 📊 **SQL Query Optimization**: Efficient data querying in production systems.  
-- 📞 **USSD via Twilio**: Mobile service development with Django/Node.js.  
-- 🖼️ **Image Processing Script**: Automated overlays with dynamic positioning and font handling.  
-- 🧠 **Grade Preview System**: Logic-driven grade visibility with editable conditions.  
-- 📄 **PDF Terminal Reports**: Auto-generated, data-rich student reports with branding.
+## 📊 GitHub activity
 
----
+<p><img src="assets/stats/numbers.svg" width="100%" alt="Total contributions, current streak, longest streak and number of public projects"></p>
 
-## 💞️ Open to Collaborations
-Let’s work together on:
-- 💡 Open-source backend or automation tools  
-- 🖥️ Python/Django/FastAPI projects  
-- ⚛️ Full-stack React + TypeScript/JavaScript solutions  
-- 📞 USSD & SMS applications  
-- ⚙️ High-performance APIs and backend systems  
+<p><img src="assets/stats/year.svg" width="100%" alt="Calendar of contributions over the last year"></p>
 
----
+<p><img src="assets/stats/languages.svg" width="100%" alt="Most used languages across public projects"></p>
 
-## 📫 Get in Touch
-- ✉️ **Email**: [kobbygilbert233@gmail.com](mailto:kobbygilbert233@gmail.com)  
+## 🤝 Let's build something
 
----
+I'm open to collaborating on Python and FastAPI backends, full-stack React apps, USSD and SMS services, and open-source automation tools. [Send me an email](mailto:kobbygilbert233@gmail.com).
 
-## 😄 Fun Fact
-Every challenge is an opportunity. If it can be **automated**, **optimized**, or **improved**—I'm all in!
+<img src="assets/divider.svg" width="100%" alt="">
 
----
-
-> 📌 *“Great systems are not just built—they're engineered with intention.”*
+<p align="center"><i>Great systems are not just built. They're engineered with intention.</i></p>
