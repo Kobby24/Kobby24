@@ -13,48 +13,48 @@ I build backends in Python and put machine learning models behind interfaces peo
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 🚀 Featured projects
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚽ <a href="https://github.com/Kobby24/Football-transfer-value-predictor">Pitchworth</a></h3>
+      <h3> <a href="https://github.com/Kobby24/Football-transfer-value-predictor">Pitchworth</a></h3>
       <p>Type a footballer's name to see a predicted market value and why the model chose it. Then change the stats and watch it move.</p>
       <p><code>FastAPI</code> <code>scikit-learn</code> <code>React</code> <code>SQLite</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/Kobby24/rag-platform-backend">RAG as a Service</a></h3>
+      <h3> <a href="https://github.com/Kobby24/rag-platform-backend">RAG as a Service</a></h3>
       <p>A developer platform for chatting with your own files: accounts, projects, uploads and answers. <a href="https://rag-platform-frontend-wine.vercel.app">Try it</a> or see the <a href="https://github.com/Kobby24/rag-platform-frontend">frontend</a>.</p>
       <p><code>FastAPI</code> <code>Supabase</code> <code>Gemini</code> <code>TypeScript</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧬 <a href="https://github.com/Kobby24/microai_api">MicroAI</a></h3>
+      <h3> <a href="https://github.com/Kobby24/microai_api">MicroAI</a></h3>
       <p>A research API that runs cancer models on gene-expression data and explains each prediction with SHAP. Built with a collaborator.</p>
       <p><code>FastAPI</code> <code>scikit-learn</code> <code>SHAP</code> <code>R</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚖️ <a href="https://github.com/Kobby24/ghana-toxicity-bias">Ghana Toxicity Bias</a></h3>
+      <h3> <a href="https://github.com/Kobby24/ghana-toxicity-bias">Ghana Toxicity Bias</a></h3>
       <p>Does a toxicity classifier score harmless sentences more harshly when they mention a Ghanaian ethnic group? A benchmark to find out, in progress.</p>
       <p><code>Python</code> <code>PyTorch</code> <code>NLP</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🩻 <a href="https://github.com/DCIT-407-IMAGE-PROCESSING/ChestXrayEnhancement-Group01">Chest X-ray Enhancement</a></h3>
+      <h3> <a href="https://github.com/DCIT-407-IMAGE-PROCESSING/ChestXrayEnhancement-Group01">Chest X-ray Enhancement</a></h3>
       <p>Compares image enhancement methods on real chest X-rays, side by side. A group project I contributed to.</p>
       <p><code>Python</code> <code>OpenCV</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔧 <a href="https://github.com/Kobby24/auto_parts_shop">Auto Parts Shop</a></h3>
+      <h3> <a href="https://github.com/Kobby24/auto_parts_shop">Auto Parts Shop</a></h3>
       <p>A storefront for browsing car parts by brand and model, with a shopping cart.</p>
       <p><code>React</code> <code>Material UI</code></p>
     </td>
   </tr>
 </table>
 
-## 🛠️ Tech stack
+##  Tech stack
 
 <table>
   <tr>
@@ -106,7 +106,7 @@ I build backends in Python and put machine learning models behind interfaces peo
   </tr>
 </table>
 
-## 📊 GitHub activity
+## GitHub activity
 
 <p><img src="assets/stats/numbers.svg" width="100%" alt="Total contributions, current streak, longest streak and number of public projects"></p>
 
@@ -114,7 +114,7 @@ I build backends in Python and put machine learning models behind interfaces peo
 
 <p><img src="assets/stats/languages.svg" width="100%" alt="Most used languages across public projects"></p>
 
-## 🤝 Let's build something
+## Let's build something
 
 I'm open to collaborating on Python and FastAPI backends, full-stack React apps, USSD and SMS services, and open-source automation tools. [Send me an email](mailto:kobbygilbert233@gmail.com).
 
